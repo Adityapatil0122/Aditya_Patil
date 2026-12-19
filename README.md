@@ -1,51 +1,43 @@
 ﻿# Aditya Patil — Portfolio
 
-Personal portfolio for Aditya Patil, a Full Stack Developer Intern at Finlec Technologies LLP. It showcases experience, selected projects, services, and contact information in a responsive single-page site.
+Personal portfolio of Aditya Patil, a Software Developer and Full Stack Developer currently pursuing PGCP-AC at CDAC Bengaluru.
 
-## Live site
+## 🌐 Live Website
 
-- [adityapatil.shop](https://adityapatil.shop)
+[adityapatil.shop](https://adityapatil.shop)
 
-## Features
+## ✨ Features
 
-- Hero section with particles, custom cursor, and scroll progress
-- About, experience, projects, and contact sections
-- Responsive navigation with mobile menu
-- Downloadable CV: `Aditya_CV.pdf`
+- Interactive animations and smooth scrolling
+- Experience, skills, projects and education
+- Responsive design
+- Downloadable resume
+- Hire Me form and WhatsApp integration
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-- HTML5
-- CSS3
-- JavaScript
-- Google Fonts
-- Phosphor Icons
+HTML5, CSS3, JavaScript, GSAP, ScrollTrigger, Lenis and Phosphor Icons.
 
-## Project Structure
+## 📂 Project Structure
 
 - index.html
 - style.css
 - script.js
-- Aditya_CV.pdf
+- AdityaPatil_CV-1.pdf
+- README.md
 
-## Run Locally
+## 🚀 Run Locally
 
-1. Open index.html in a browser
+Open `index.html` using VS Code Live Server.
 
-Optional (if you prefer a local server):
+## 🌍 Deployment
 
-1. python -m http.server 8000
-2. Open http://localhost:8000
+Hosted on Vercel with automatic deployment through GitHub.
 
-## Deploy to GitHub Pages
+## 📬 Contact
 
-1. Push to the main branch
-2. In GitHub: Settings > Pages
-3. Source: Deploy from a branch
-4. Branch: main / (root)
+[LinkedIn](https://www.linkedin.com/in/aditya-patil-497b3224b/) • [GitHub](https://github.com/Adityapatil0122) • [Email](mailto:adityalpatil2004@gmail.com)
 
-After enabling Pages, your site will be available at the Live Site URL above.
+---
 
-## Update Resume
-
-Replace `Aditya_CV.pdf` and keep the same filename so the download link continues to work.
+© 2026 Aditya Patil. All rights reserved.
