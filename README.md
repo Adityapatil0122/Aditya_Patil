@@ -40,4 +40,4 @@ Hosted on Vercel with automatic deployment through GitHub.
 
 ---
 
-© 2026 Aditya Patil. All rights reserved.
+© 2027 Aditya Patil. All rights reserved.
